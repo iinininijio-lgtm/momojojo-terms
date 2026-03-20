@@ -1,0 +1,26 @@
+!DOCTYPE html
+html
+head
+meta charset=UTF-8
+titlemomojojo Terms of Servicetitle
+head
+body style=font-family Arial; max-width 800px; margin 40px auto; line-height 1.6;
+h1momojojo Terms of Serviceh1
+pstrongLast Updated 20260320strongp
+pWelcome to strongmomojojostrong. By accessing or playing this game, you agree to these Terms.p
+h2Eligibilityh2
+pYou must be at least 13 years old to play this game.p
+h2Licenseh2
+pThe game is provided for personal entertainment only. You may not copy, modify, reverse engineer, or resell the game.p
+h2Service Availabilityh2
+pWe may update or discontinue the game at any time.p
+h2User Conducth2
+pYou agree not to exploit bugs, cheat, or use malicious tools.p
+h2Disclaimerh2
+pThe game is provided as is without warranties.p
+h2Limitation of Liabilityh2
+pThe developer is not liable for any damages from using the game.p
+h2Contacth2
+pEmail 877637159@qq.comp
+body
+html
